@@ -1,0 +1,35 @@
+img { display: block; max-width: 100%; }
+h1, h2 { text-transform: uppercase; font-weight: 500; }
+h1 { font-size: clamp(28px, 3.1vw, 60px); margin-bottom: 20px; }
+h2 { font-size: clamp(22px, 2.2vw, 40px); color: #aaa; }
+.intro { padding-top: 70px; }
+.label { color: #666; text-transform: uppercase; margin-bottom: 8px; }
+.text { color: #777; line-height: 1.7; max-width: 62%; }
+.hero { position: relative; margin-top: -40px; }
+.hero img { width: 100%; height: auto; }
+.star { position: absolute; left: 1%; bottom: 3%; display: grid; place-items: center; width: 8%; aspect-ratio: 1; border: 1px solid #222; border-radius: 50%; color: #666; font-size: 3vw; }
+.scroll { position: absolute; right: 2%; bottom: 8%; text-transform: uppercase; color: #888; font-size: 14px; }
+.clients { margin-top: 40px; text-align: center; }
+.clients p { color: #777; text-transform: uppercase; font-size: 13px; margin-bottom: 16px; }
+.clients img { width: 100%; padding: 24px 8%; background: #111; }
+.category { padding-top: 80px; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.controls { display: flex; gap: 12px; }
+.round { width: 48px; height: 48px; border: 0; border-radius: 50%; background: #1c1c1c; color: #fff; font-size: 24px; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding-block: 40px; border-bottom: 1px solid #1c1c1c; }
+.grid img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; }
+.info { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 18px; }
+h3 { font-size: 18px; font-weight: 500; margin-bottom: 6px; }
+small { color: #666; }
+.info a { text-transform: uppercase; font-size: 14px; white-space: nowrap; }
+.rest { padding-top: 100px; }
+
+@media (max-width: 900px) {
+  .intro { padding-top: 40px; }
+  .text { max-width: 100%; }
+  .hero { margin-top: 24px; }
+  .star, .scroll { display: none; }
+  .grid { grid-template-columns: 1fr; }
+  .category { padding-top: 40px; }
+  .rest { padding-top: 50px; }
+}

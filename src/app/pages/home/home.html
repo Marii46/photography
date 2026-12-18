@@ -1,0 +1,93 @@
+<div class="top">
+  <div class="container content">
+    <div>
+      <p class="intro">Stunning Photography by</p>
+      <h1>Damien Braun</h1>
+    </div>
+    <h2 class="work">Let’s <span>↗</span><br>Work Together</h2>
+  </div>
+</div>
+
+<ul class="tags">
+  @for (tag of tags; track tag) {
+    <li><b>✴</b> {{ tag }}</li>
+  }
+</ul>
+
+<div class="container">
+  <img class="gallery" src="hero.png" alt="Photography collage">
+</div>
+
+<section class="container about">
+  <div class="head">
+    <div>
+      <p class="label">About</p>
+      <h2>I am Damien</h2>
+    </div>
+    <a routerLink="/about" class="btn">Know More →</a>
+  </div>
+
+  <div class="about-grid">
+    <img src="about.png" alt="Damien Braun">
+    <div class="card">
+      <div class="block">
+        <h3>✦ Introduction</h3>
+        <p>My journey as a photographer has been a lifelong quest to capture the extraordinary in the ordinary, to freeze fleeting moments in time, and to share the world's beauty as I see it. Based in the enchanting landscapes of the USA, I find inspiration in every corner of this diverse and vibrant country. Join me as we embark on a visual odyssey, where each photograph tells a story, and every frame is a piece of my heart.</p>
+      </div>
+      <div class="block">
+        <h3>✦ Contact Information</h3>
+        <div class="info">
+          <div>
+            <h4>Email</h4>
+            <p>damienbraun&#64;gmail.com</p>
+          </div>
+          <div>
+            <h4>Phone Number</h4>
+            <p>+00 000000000</p>
+          </div>
+        </div>
+        <div class="actions">
+          <div class="social">
+            <a href="#">f</a>
+            <a href="#">𝕏</a>
+            <a href="#">in</a>
+          </div>
+          <a routerLink="/contact" class="btn">Let’s Work</a>
+          <a href="cv.pdf" download class="btn">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container services">
+  <div class="head">
+    <div>
+      <p class="label">Services</p>
+      <h2>My Photography Services</h2>
+    </div>
+    <div class="controls">
+      <button class="round">‹</button>
+      <button class="round">›</button>
+      <a routerLink="/services" class="btn">View All Services →</a>
+    </div>
+  </div>
+
+  <div class="service-grid">
+    <div>
+      <h3 class="title">Events <i>↗</i></h3>
+      <p class="text">Our event photography service is dedicated to capturing the magic of your special occasions. Whether it's a wedding, corporate event, or milestone celebration, we're there to document every heartfelt moment. We blend into the background, ensuring natural and candid shots that reflect the emotions of the day.</p>
+      <h4>Service Highlights</h4>
+      <ul class="highlights">
+        @for (item of highlights; track item) {
+          <li>✦ {{ item }}</li>
+        }
+      </ul>
+    </div>
+    <img src="events.png" alt="Event photography">
+  </div>
+</section>
+
+<app-works />
+<app-faq />
+<app-testimonials />

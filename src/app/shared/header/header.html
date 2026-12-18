@@ -1,0 +1,18 @@
+<header class="container">
+  <a routerLink="/" class="logo">DAMIEN</a>
+  <nav>
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/about" routerLinkActive="active">About Me</a>
+    <a routerLink="/portfolio" routerLinkActive="active">Portfolio</a>
+    <a routerLink="/services" routerLinkActive="active">Services</a>
+  </nav>
+  <div class="right">
+    @if (auth.user()) {
+      <a href="#" class="contact" (click)="auth.logout(); $event.preventDefault()">Logout ({{ auth.user() }})</a>
+    } @else {
+      <a routerLink="/register" class="contact">Register</a>
+      <a routerLink="/login" class="contact">Login</a>
+    }
+    <a routerLink="/contact" class="contact">Contact Me</a>
+  </div>
+</header>

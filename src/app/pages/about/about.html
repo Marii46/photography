@@ -1,0 +1,50 @@
+<section class="container">
+  <div class="title-row">
+    <div>
+      <p class="label">About</p>
+      <h1>About Damien Braun</h1>
+    </div>
+    <img src="about-top.png" alt="">
+  </div>
+
+  <div class="stats">
+    @for (s of stats; track s.label) {
+      <div class="stat">
+        <strong>{{ s.value }}</strong>
+        <small>{{ s.label }}</small>
+      </div>
+    }
+  </div>
+
+  <div class="hero">
+    <img src="about-hero.png" alt="Damien Braun">
+    <span class="star">✦</span>
+    <p class="scroll">Scroll down to see<br>my journey</p>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="line">My Biography</h2>
+  <div class="bio">
+    @for (text of biography; track text) {
+      <p>{{ text }}</p>
+    }
+  </div>
+</section>
+
+<section class="container">
+  <div class="line">
+    <p class="label">Journey</p>
+    <h2>Damien’s Journey - A Timeline</h2>
+  </div>
+  <div class="timeline">
+    @for (t of timeline; track t.year) {
+      <article>
+        <h3>Year - {{ t.year }}</h3>
+        <p>{{ t.text }}</p>
+      </article>
+    }
+  </div>
+</section>
+
+<app-testimonials />

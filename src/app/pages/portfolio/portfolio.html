@@ -1,0 +1,48 @@
+<section class="container intro">
+  <p class="label">Portfolio</p>
+  <h1>Visual Poetry in Pixels</h1>
+  <p class="text">Step into a visual journey that encapsulates the essence of my lens. Each photograph in this portfolio is a narrative, a frozen moment in time, and a testament to the artistry and passion poured into every frame. Explore the diverse tapestry of stories I've had the privilege to capture and witness the world through my lens.</p>
+
+  <div class="hero">
+    <img src="portfolio-hero.png" alt="Portfolio">
+    <span class="star">✦</span>
+    <p class="scroll">Scroll down to see<br>the works</p>
+  </div>
+</section>
+
+<div class="clients">
+  <p>Brands I have worked with</p>
+  <img src="clients.png" alt="Client logos">
+</div>
+
+@for (category of categories; track category.title) {
+  <section class="container category">
+    <div class="head">
+      <h2>{{ category.title }}</h2>
+      <div class="controls">
+        <button class="round">‹</button>
+        <button class="round">›</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      @for (work of category.works; track work.image) {
+        <article>
+          <img [src]="work.image" [alt]="work.title">
+          <div class="info">
+            <div>
+              <h3>{{ work.title }}</h3>
+              <small>{{ work.date }}</small>
+            </div>
+            <a href="#">View Project ↗</a>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+}
+
+<div class="rest">
+  <app-faq />
+  <app-testimonials />
+</div>

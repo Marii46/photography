@@ -1,0 +1,44 @@
+<section class="container hero">
+  <div class="heading">
+    <p class="label">Services</p>
+    <h1>Diverse Photography Offerings</h1>
+    <p class="muted">Unlock the full spectrum of professional photography services tailored to your vision. From timeless portraits to captivating event coverage, I bring a unique blend of creativity and technical expertise to each project.</p>
+  </div>
+  <img src="services-hero.png" alt="Photo studio">
+  <span class="star">✦</span>
+  <p class="scroll">Scroll down to see<br>all services</p>
+</section>
+
+@for (service of services; track service.title) {
+  <section class="container">
+    <div class="about">
+      <div>
+        <h2>{{ service.title }}</h2>
+        <p class="muted">{{ service.text }}</p>
+        <a routerLink="/portfolio" class="link">View Projects ↗</a>
+      </div>
+      <img [src]="service.image" [alt]="service.title">
+    </div>
+
+    @for (plan of service.plans; track plan.name) {
+      <div class="plan">
+        <div>
+          <h3>{{ plan.name }}</h3>
+          <div class="price-row">
+            <strong>{{ plan.price }}</strong>
+            <a routerLink="/contact" class="link">Book a Call ↗</a>
+          </div>
+        </div>
+        <ul>
+          @for (item of plan.items; track item) {
+            <li>✦ {{ item }}</li>
+          }
+        </ul>
+      </div>
+    }
+  </section>
+}
+
+<div class="faq">
+  <app-faq />
+</div>

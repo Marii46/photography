@@ -1,0 +1,14 @@
+:host { display: block; border-bottom: 1px solid #1c1c1c; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; min-height: 100px; padding-inline: 36px; border-inline: 1px solid #1c1c1c; }
+.logo { font-size: 32px; font-weight: 700; }
+nav { display: flex; align-self: stretch; padding-top: 14px; }
+nav a { display: flex; align-items: center; padding: 14px 40px; color: #888; border: 1px solid #1c1c1c; border-bottom: 0; }
+nav a.active { background: #151515; color: #fff; }
+.contact { padding: 18px 26px; border-radius: 10px; background: #1c1c1c; }
+
+@media (max-width: 768px) {
+  header { padding: 16px 0; border: 0; }
+  nav { order: 3; width: 100%; }
+  nav a { flex: 1; justify-content: center; padding: 12px 4px; font-size: 14px; }
+}
+.right { display: flex; gap: 12px; }

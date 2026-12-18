@@ -1,0 +1,46 @@
+<section class="container hero">
+  <img src="contact-hero.png" alt="Contact">
+  <div class="text">
+    <p class="label">Contact Me</p>
+    <h1>Get in Touch with Me</h1>
+    <p class="muted">Step into a world of timeless photography with Damien Braun. Explore our range of photography services, each crafted to tell your unique story through captivating images. Whether it's the magic of portraits, the emotion of events, or the allure of commercial photography, we're here to bring your vision to life.</p>
+  </div>
+  <p class="scroll">Scroll down to send<br>me a message</p>
+</section>
+
+<section class="container row">
+  <div>
+    <h2>Contact Information</h2>
+    <p class="muted">Feel free to reach out to us through various channels. We are available by phone, email, and social media for your convenience.</p>
+  </div>
+  <div class="links">
+    <a href="tel:+11234567890">+1-123-456-7890 ↗</a>
+    <a href="mailto:info&#64;damien.braunphotography.com">info&#64;damien.braunphotography.com ↗</a>
+  </div>
+</section>
+
+<section class="container row">
+  <div>
+    <h2>Send Me a Message</h2>
+    <p class="muted">Have a specific inquiry or message for us? Please use this contact form below, and we'll get back to you promptly.</p>
+  </div>
+
+  <form (ngSubmit)="submit()">
+    <div class="two">
+      <label>First Name <input name="firstName" [(ngModel)]="form.firstName" placeholder="First Name" required></label>
+      <label>Last Name <input name="lastName" [(ngModel)]="form.lastName" placeholder="Last Name" required></label>
+    </div>
+    <div class="two">
+      <label>Email <input type="email" name="email" [(ngModel)]="form.email" placeholder="Email Address" required></label>
+      <label>Phone Number <input name="phone" [(ngModel)]="form.phone" placeholder="Phone Number"></label>
+    </div>
+    <label>Your Message <input name="message" [(ngModel)]="form.message" placeholder="Message" required></label>
+
+    <button type="submit">Send Message <span>↗</span></button>
+    @if (sent) { <p class="ok">Thank you! Your message has been sent.</p> }
+  </form>
+</section>
+
+<div class="rest">
+  <app-testimonials />
+</div>
